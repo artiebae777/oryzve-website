@@ -56,3 +56,19 @@ document.addEventListener('DOMContentLoaded',()=>{
   window.open('https://wa.me/212633523734?text='+msg,'_blank');
  });
 });
+
+/* Subtle parallax on full-bleed interlude (Aman/Rosewood chapter feel) */
+document.addEventListener('DOMContentLoaded',()=>{
+ if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ const el=document.querySelector('.interlude'); if(!el)return;
+ let ticking=false;
+ function move(){
+  const r=el.getBoundingClientRect();
+  const p=(r.top+r.height/2-window.innerHeight/2)/window.innerHeight;
+  el.style.setProperty('--parallax',(p*-36)+'px');
+  el.style.backgroundPosition=`center calc(50% + ${p*-36}px)`;
+  ticking=false;
+ }
+ window.addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(move)}},{passive:true});
+ move();
+});
