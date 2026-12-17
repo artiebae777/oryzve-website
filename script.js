@@ -1,9 +1,45 @@
-
 document.addEventListener('DOMContentLoaded',()=>{
+ const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+ /* Navigation: transparent over hero, ivory once scrolled (always ivory without a hero) */
+ const header=document.querySelector('header');
+ const hasHero=!!document.querySelector('.hero');
+ function navState(){
+  if(!header)return;
+  header.classList.toggle('scrolled',!hasHero||window.scrollY>window.innerHeight*0.72);
+ }
+ navState();
+ window.addEventListener('scroll',navState,{passive:true});
+ window.addEventListener('resize',navState,{passive:true});
+
+ /* Mobile menu */
  const menu=document.querySelector('.mobile-menu');
  document.querySelector('.burger')?.addEventListener('click',()=>menu.classList.add('open'));
  document.querySelector('.mobile-menu .close')?.addEventListener('click',()=>menu.classList.remove('open'));
  menu?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.classList.remove('open')));
+
+ /* Gentle reveal on scroll, staggered within each group */
+ if(!reduced&&'IntersectionObserver' in window){
+  const targets=document.querySelectorAll(
+   'section .wrap > *, .card, .destination, .feature, .step, .list-card, .principle');
+  const seen=new Map();
+  targets.forEach(el=>{
+   if(el.closest('.hero'))return;
+   el.classList.add('reveal');
+   const parent=el.parentElement;
+   const i=seen.get(parent)||0;
+   seen.set(parent,i+1);
+   el.style.transitionDelay=Math.min(i,5)*90+'ms';
+  });
+  const io=new IntersectionObserver(entries=>{
+   entries.forEach(e=>{
+    if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}
+   });
+  },{threshold:0.12,rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+ }
+
+ /* Enquiry form: adaptive fields, WhatsApp submission, email fallback */
  const service=document.getElementById('service');
  function adapt(){if(!service)return;document.querySelectorAll('[data-services]').forEach(el=>{el.style.display=el.dataset.services.split(',').includes(service.value)?'flex':'none'})}
  service?.addEventListener('change',adapt);adapt();
