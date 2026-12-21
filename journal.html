@@ -2,10 +2,31 @@
 <title>Journal | ORYZVÉ</title><meta name="description" content="Seasonal notes from ORYZVÉ.">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="club.css"></head><body>
-<nav><a class="logo" href="index.html">ORYZVÉ</a><div class="links"><a href="experience.html">THE EXPERIENCE</a><a href="services.html">SERVICES</a><a href="destinations.html">DESTINATIONS</a><a href="journal.html">JOURNAL</a><a href="experience.html#about">ABOUT</a></div><a class="enquire" href="enquire.html">ENQUIRE →</a></nav>
+<nav><a class="logo" href="index.html">ORYZVÉ</a><div class="links"><a href="experience.html">THE EXPERIENCE</a><a href="services.html">SERVICES</a><a href="destinations.html">DESTINATIONS</a><a href="journal.html">JOURNAL</a><a href="experience.html#about">ABOUT</a></div><div class="nav-actions"><a class="enquire" href="enquire.html">ENQUIRE →</a><button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span></span><span></span><span></span></button></div></nav>
+<div class="menu-overlay" id="site-menu" role="dialog" aria-modal="true" aria-label="Site menu" aria-hidden="true"><div class="menu-inner">
+<div class="menu-top"><a class="logo" href="index.html">ORYZVÉ</a><button class="menu-close" type="button" aria-label="Close menu">×</button></div>
+<p class="menu-eyebrow">PRIVATE CONCIERGE · INTERNATIONAL</p>
+<nav class="menu-links" aria-label="Menu">
+<a href="experience.html"><small>01</small><span>The Experience</span><b>→</b></a>
+<a href="services.html"><small>02</small><span>Services</span><b>→</b></a>
+<a href="destinations.html"><small>03</small><span>Destinations</span><b>→</b></a>
+<a href="journal.html"><small>04</small><span>Journal</span><b>→</b></a>
+<a href="experience.html#about"><small>05</small><span>About</span><b>→</b></a>
+<a class="menu-enquire" href="enquire.html"><small>06</small><span>Enquire</span><b>→</b></a>
+</nav>
+<p class="menu-foot">CONSIDER IT HANDLED.</p>
+</div></div>
 <header class="hero" style="background-image:url(assets/villa-club-v3.jpg)"><div class="hero-copy"><p class="eyebrow">JOURNAL</p><div class="rule"></div><h1>Notes from<br><em>the season.</em></h1><p class="lede">Short readings on places, timing and travelling well.</p><div class="glass"><a href="destinations.html">DESTINATIONS</a><a class="ghost" href="enquire.html">ENQUIRE</a></div></div></header>
 <section class="split" id="winter"><img src="assets/alps-club-v3.jpg"><div><p class="eyebrow" style="color:#6B5B4B">WINTER</p><h2>Winter, quietly.</h2><p>The best Alpine weeks are not the busiest ones. Arrive midweek, ski early, lunch long, and let the transfer, the table and the chalet be settled before you land. Christmas in the mountains should feel like candlelight, not logistics.</p><a class="btn" href="destinations.html">THE ALPS →</a></div></section>
 <section class="split alt" id="mediterranean"><div><p class="eyebrow" style="color:#6B5B4B">MEDITERRANEAN</p><h2>The Riviera, off-season.</h2><p>When the crowds leave, the coast belongs to the people who live there: empty harbours, honest light, tables you can actually book. It is our favourite time to arrange the Mediterranean.</p><a class="btn" href="services.html#yachts">YACHTS →</a></div><img src="assets/yacht-club-v3.jpg"></section>
 <section class="split" id="arranged"><img src="assets/hero-club-v3.jpg"><div><p class="eyebrow" style="color:#6B5B4B">BEHIND THE SCENES</p><h2>One message, arranged.</h2><p>A request arrives. We check operators, timing and terms, then return one clear proposal in writing. You confirm, pay the operator directly, and travel. The work is invisible; that is the point.</p><a class="btn" href="experience.html">HOW IT WORKS →</a></div></section>
 <footer><span class="logo" style="font-size:22px">ORYZVÉ</span><div class="links"><a href="experience.html">THE EXPERIENCE</a><a href="services.html">SERVICES</a><a href="destinations.html">DESTINATIONS</a><a href="journal.html">JOURNAL</a><a href="enquire.html">ENQUIRE</a></div><span><a href="https://www.instagram.com/oryzve.concierge">IG</a>&nbsp;&nbsp;<a href="https://www.linkedin.com/company/oryzve-concierge">IN</a></span></footer>
+<script>
+(function(){var open=document.querySelector('.menu-button'),menu=document.getElementById('site-menu'),close=menu.querySelector('.menu-close');
+function setMenu(on){document.body.classList.toggle('menu-open',on);open.setAttribute('aria-expanded',on);open.setAttribute('aria-label',on?'Close menu':'Open menu');menu.setAttribute('aria-hidden',!on);if(on){close.focus();}else{open.focus();}}
+open.addEventListener('click',function(){setMenu(!document.body.classList.contains('menu-open'));});
+close.addEventListener('click',function(){setMenu(false);});
+menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){document.body.classList.remove('menu-open');});});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.body.classList.contains('menu-open')){setMenu(false);}});})();
+</script>
 </body></html>

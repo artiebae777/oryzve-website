@@ -41,3 +41,30 @@ input,select,textarea{width:100%;margin-top:9px;padding:17px 18px;border-radius:
 footer{background:#1D1A18;color:#F3ECE1;display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;padding:46px 6vw;font-size:11px;letter-spacing:.26em}
 footer .links{display:flex;gap:34px;flex-wrap:wrap}
 @media(max-width:850px){nav .links{display:none}.strips{grid-template-columns:1fr 1fr}.strip{min-height:340px}.split,.cards,.steps,form{grid-template-columns:1fr}.leg{grid-template-columns:1fr}.split img{height:420px}}
+
+/* Hamburger menu — members club overlay */
+body.menu-open{overflow:hidden}
+.nav-actions{display:flex;align-items:center;gap:14px}
+.menu-button{width:46px;height:46px;flex:0 0 46px;border-radius:50%;border:1px solid rgba(255,255,255,.85);background:rgba(255,255,255,.08);display:grid;place-content:center;gap:5px;padding:0;transition:background .25s ease}
+.menu-button span{display:block;width:18px;height:1px;background:#fff;transition:background .25s ease}
+.menu-button:hover{background:#F3ECE1}.menu-button:hover span{background:#211D1A}
+.menu-button:focus-visible,.menu-close:focus-visible,.menu-links a:focus-visible{outline:2px solid #D8C6AC;outline-offset:4px}
+.menu-overlay{position:fixed;inset:0;z-index:50;background:radial-gradient(1100px 620px at 85% -10%,rgba(216,198,172,.20),transparent 60%),linear-gradient(160deg,rgba(38,32,28,.98),rgba(24,21,19,.99));backdrop-filter:blur(22px) saturate(130%);-webkit-backdrop-filter:blur(22px) saturate(130%);color:#F3ECE1;opacity:0;visibility:hidden;transform:translateY(-14px);transition:opacity .35s ease,transform .35s ease,visibility .35s}
+body.menu-open .menu-overlay{opacity:1;visibility:visible;transform:none}
+.menu-inner{max-width:1120px;height:100%;margin:0 auto;padding:34px 6vw 42px;display:flex;flex-direction:column}
+.menu-top{display:flex;justify-content:space-between;align-items:center}
+.menu-close{width:50px;height:50px;border-radius:50%;border:1px solid rgba(243,236,225,.75);background:rgba(255,255,255,.05);color:#F3ECE1;font-family:"Cormorant Garamond",serif;font-size:32px;font-weight:300;line-height:1;padding:0 0 4px;transition:background .25s ease,color .25s ease}
+.menu-close:hover{background:#F3ECE1;color:#211D1A}
+.menu-eyebrow{margin-top:7vh;font-size:11px;letter-spacing:.34em;font-weight:700;color:#D8C6AC}
+.menu-links{margin:auto 0;width:100%}
+.menu-links a{display:flex;align-items:baseline;gap:30px;padding:13px 4px;border-bottom:1px solid rgba(216,198,172,.30);color:#F3ECE1;transition:padding-left .25s ease,color .25s ease}
+.menu-links a:first-child{border-top:1px solid rgba(216,198,172,.30)}
+.menu-links small{font-size:11px;letter-spacing:.3em;font-weight:700;color:#D8C6AC}
+.menu-links span{font-family:"Cormorant Garamond",serif;font-weight:300;font-size:clamp(40px,6vw,68px);line-height:1.08}
+.menu-links b{margin-left:auto;font-weight:300;font-size:24px;color:#D8C6AC}
+.menu-links a:hover{padding-left:16px;color:#fff}
+.menu-links a:hover span{font-style:italic}
+.menu-links a.menu-enquire span{font-style:italic;color:#E8D9BE}
+.menu-foot{font-size:11px;letter-spacing:.34em;font-weight:700;color:#EFE6D8}
+@media(max-width:560px){nav{padding:12px 16px}.logo{font-size:20px;letter-spacing:.3em}nav .enquire{display:none}.menu-inner{padding:26px 7vw 34px}.menu-links a{gap:20px;padding:11px 2px}.menu-links span{font-size:42px}}
+@media(prefers-reduced-motion:reduce){.menu-overlay,.menu-links a,.menu-button,.menu-close{transition:none}}
