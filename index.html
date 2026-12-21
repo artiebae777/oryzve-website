@@ -1,44 +1,148 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Private Concierge Services | ORYZVÉ</title><meta name="description" content="ORYZVÉ is a private concierge coordinating private aviation, yacht charters, helicopter and ground transfers, and bespoke experiences from Morocco, worldwide."><meta property="og:title" content="Private Concierge Services | ORYZVÉ"><meta property="og:description" content="ORYZVÉ is a private concierge coordinating private aviation, yacht charters, helicopter and ground transfers, and bespoke experiences from Morocco, worldwide."><meta property="og:type" content="website"><meta property="og:url" content="https://oryzve.company/">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head><body><header><nav class="nav" aria-label="Main navigation"><a class="logo" href="index.html">ORYZVÉ</a>
-<a href="index.html">Home</a><div class="dropdown"><a href="index.html#services" aria-haspopup="true">Services</a><div class="dropdown-menu"><a href="private-aviation.html">Private Aviation<small>Private aircraft charter arrangements, tailored flight requests and personalized aviation coordination.</small></a><a href="yacht-charters.html">Yacht Charters<small>Private yacht arrangements, tailored sailing experiences and charter coordination.</small></a><a href="helicopter-transfers.html">Helicopter Transfers<small>Private helicopter transfer requests and coordination through professional providers.</small></a><a href="ground-transportation.html">Ground Transportation<small>Chauffeur services, luxury vehicles, airport transfers and tailored ground arrangements.</small></a><a href="bespoke-experiences.html">Bespoke Experiences<small>Personalized lifestyle requests, VIP access, exclusive experiences and tailored arrangements.</small></a></div></div>
-<a href="index.html#empty-legs">Empty Legs</a><a href="about.html">About</a><a href="contact.html">Contact</a><a class="enquiry" href="request.html">Make an Enquiry</a>
-<button class="burger" aria-label="Open menu">☰</button></nav></header>
-<div class="mobile-menu"><button class="close" aria-label="Close menu">×</button><a href="index.html">Home</a><a href="private-aviation.html">Private Aviation</a><a href="yacht-charters.html">Yacht Charters</a><a href="helicopter-transfers.html">Helicopter Transfers</a><a href="ground-transportation.html">Ground Transportation</a><a href="bespoke-experiences.html">Bespoke Experiences</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="request.html">Make an Enquiry</a></div>
-<main>
-<section class="hero" style="background-image:url('assets/hero-jet.jpg')"><div class="wrap"><p class="label">Private Concierge · Morocco &amp; Worldwide</p><h1>The world, arranged around <em>you</em>.</h1><p>From private aviation to extraordinary experiences, ORYZVÉ coordinates exceptional arrangements around your preferences.</p><div class="actions"><a class="btn champagne" href="request.html">Request an Arrangement</a><a class="btn light" href="#services">Explore Services</a></div><div class="hero-meta"><span><small>Foundation</small>Morocco</span><span>Worldwide, by request</span><span>Personally coordinated</span></div><span class="scroll-cue" aria-hidden="true">Scroll</span></div></section>
+<title>Private Concierge Services | ORYZVÉ</title><meta name="description" content="ORYZVÉ is a private concierge coordinating private aviation, yacht charters, helicopter and ground transfers, and bespoke experiences from Morocco, worldwide."><meta property="og:title" content="Private Concierge Services | ORYZVÉ"><meta property="og:description" content="One message. The rest is arranged — from Morocco, worldwide."><meta property="og:type" content="website"><meta property="og:url" content="https://oryzve.company/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#F4F0E8;--ink:#191713;--ch:#C5AE8B;--chd:#9A8563;--stone:#77736D;--line:#DCD2BE;--serif:'Cormorant Garamond',Georgia,serif;--sans:Manrope,system-ui,sans-serif;--ease:cubic-bezier(.22,.61,.21,1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--sans);line-height:1.75;overflow-x:hidden}
+::selection{background:var(--ch)}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.wrap{max-width:1320px;margin:auto;padding:0 clamp(24px,5vw,64px)}
+.label{font-size:.62rem;letter-spacing:.38em;text-transform:uppercase;color:var(--chd);font-weight:700}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.02;margin:0}h1 em,h2 em{font-style:italic;color:var(--chd)}
+/* nav — one line, no dropdown theatre */
+nav{display:flex;align-items:baseline;gap:38px;padding:30px clamp(24px,5vw,64px);max-width:1440px;margin:auto}
+.logo{font-family:var(--serif);font-size:1.7rem;letter-spacing:.4em;margin-right:auto}
+nav a:not(.logo){font-size:.66rem;letter-spacing:.26em;text-transform:uppercase;font-weight:600}
+nav a:not(.logo):hover{color:var(--chd)}
+/* hero — asymmetric: text low-left, tall image right, caption in margin */
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,6vw,96px);align-items:end;padding:clamp(24px,5vh,64px) 0 0}
+.hero h1{font-size:clamp(3.4rem,7.6vw,7.4rem);margin:26px 0 30px}
+.hero .sub{max-width:46ch;color:#4C4944;font-size:1.08rem}
+.hero .sub b{font-weight:600;color:var(--ink)}
+.ask{display:inline-block;margin-top:40px;padding:18px 38px;background:var(--ink);color:var(--ivory);font-size:.68rem;letter-spacing:.28em;text-transform:uppercase;font-weight:700;transition:background .4s,color .4s}
+.ask:hover{background:var(--ch);color:var(--ink)}
+.hero figure{margin:0;position:relative}
+.hero figure img{width:100%;height:min(78vh,760px);object-fit:cover}
+.hero figcaption{position:absolute;left:-14px;bottom:110px;transform:rotate(180deg);writing-mode:vertical-rl;font-size:.6rem;letter-spacing:.4em;text-transform:uppercase;color:var(--stone)}
+.hero-meta{display:flex;gap:56px;margin-top:64px;padding:20px 0 26px;border-top:1px solid var(--line);font-size:.62rem;letter-spacing:.32em;text-transform:uppercase;color:var(--stone);flex-wrap:wrap}
+section{padding:clamp(90px,11vw,150px) 0 0}
+h2{font-size:clamp(2.7rem,5.4vw,4.9rem);margin:22px 0 18px;max-width:16em}
+.lead{color:#4C4944;max-width:58ch;font-size:1.06rem}
+/* services — index rows, not cards */
+.index{margin-top:64px;border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:64px 1fr 1.1fr 210px;gap:clamp(20px,4vw,56px);align-items:center;padding:34px 0;border-bottom:1px solid var(--line);transition:background .45s var(--ease)}
+.row:hover{background:#EFE8D9}
+.row .n{font-family:var(--serif);font-style:italic;font-size:1.5rem;color:var(--chd)}
+.row h3{font-size:clamp(1.9rem,3.2vw,2.7rem)}
+.row p{margin:0;color:var(--stone);max-width:44ch;font-size:.97rem}
+.row img{width:210px;height:128px;object-fit:cover;justify-self:end;transition:transform 1.2s var(--ease)}
+.row:hover img{transform:scale(1.04)}
+.row:nth-child(even) img{width:170px;height:150px}
+/* Morocco collage — offset, overlapping caption */
+.morocco{display:grid;grid-template-columns:repeat(12,1fr);gap:28px;margin-top:70px;align-items:start}
+.morocco .a{grid-column:1/7}.morocco .a img{height:560px;width:100%;object-fit:cover}
+.morocco .b{grid-column:8/13;margin-top:130px}.morocco .b img{height:420px;width:100%;object-fit:cover}
+.morocco .note{grid-column:2/7;margin-top:-70px;background:var(--ivory);padding:34px 38px 6px;position:relative;z-index:2}
+.morocco .note p{font-family:var(--serif);font-size:1.55rem;line-height:1.45;margin:0}
+.morocco small{display:block;margin-top:14px;font-size:.6rem;letter-spacing:.34em;text-transform:uppercase;color:var(--stone)}
+/* empty legs — staggered cards, timetable voice */
+.legs{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:60px}
+.leg{background:#FBF8F1;border:1px solid var(--line);border-top:2px solid var(--ch);padding:30px 26px;display:flex;flex-direction:column}
+.leg:nth-child(2),.leg:nth-child(4){transform:translateY(44px)}
+.leg .route{font-family:var(--serif);font-size:1.85rem;line-height:1.15;margin:12px 0 10px}
+.leg .route em{color:var(--chd)}
+.leg .meta{color:var(--stone);font-size:.88rem;line-height:1.65}
+.leg .price{font-family:var(--serif);font-size:2.1rem;margin-top:auto;padding-top:22px}
+.leg .price small{font-family:var(--sans);font-size:.72rem;color:var(--stone)}
+.leg a{margin-top:14px;font-size:.64rem;letter-spacing:.26em;text-transform:uppercase;font-weight:700;border-bottom:1px solid var(--ch);padding-bottom:6px;align-self:flex-start}
+.leg a:hover{color:var(--chd)}
+.disclaimer{color:var(--stone);font-size:.8rem;max-width:72ch;margin-top:84px}
+/* interlude */
+.interlude{margin-top:clamp(90px,11vw,150px);position:relative;color:#fff;overflow:hidden}
+.interlude img{width:100%;height:82vh;object-fit:cover;transform:scale(1.08);will-change:transform}
+.interlude .over{position:absolute;inset:auto 0 0;padding:0 0 clamp(48px,8vh,84px);background:linear-gradient(0deg,rgba(17,17,17,.6),transparent)}
+.interlude h2{color:#fff}.interlude h2 em{color:#D8C5A3}
+/* how — prose with marginalia, no step boxes */
+.how{display:grid;grid-template-columns:1fr 300px;gap:clamp(40px,7vw,110px);margin-top:56px}
+.how .prose p{font-family:var(--serif);font-size:clamp(1.5rem,2.4vw,1.95rem);line-height:1.5;margin:0 0 28px;max-width:30em}
+.how .prose em{color:var(--chd)}
+.how aside{border-left:1px solid var(--line);padding-left:30px;color:var(--stone);font-size:.92rem}
+.how aside b{display:block;color:var(--ink);font-size:.62rem;letter-spacing:.32em;text-transform:uppercase;margin:26px 0 8px}
+.how aside b:first-child{margin-top:6px}
+/* close */
+.close{padding:clamp(100px,12vw,160px) 0;text-align:left}
+.close h2{font-size:clamp(3rem,6.4vw,5.8rem)}
+footer{background:var(--ink);color:#CFC7B8;padding:70px 0 36px}
+footer .wrap{display:flex;gap:60px;flex-wrap:wrap;align-items:baseline}
+footer .logo{color:var(--ivory)}footer a{font-size:.85rem;color:#BDB5A7}footer a:hover{color:#fff}
+footer .copy{width:100%;border-top:1px solid rgba(244,240,232,.14);padding-top:24px;font-size:.62rem;letter-spacing:.26em;text-transform:uppercase;color:#8F897E;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
+.rv{opacity:0;transform:translateY(30px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media(max-width:900px){nav a:not(.logo):not(.asklink){display:none}.hero{grid-template-columns:1fr}.hero figure img{height:52vh}
+.row{grid-template-columns:40px 1fr}.row p{grid-column:2}.row img{display:none}.legs{grid-template-columns:1fr}.leg:nth-child(n){transform:none}
+.morocco .a,.morocco .b,.morocco .note{grid-column:1/13;margin-top:0}.morocco .a img{height:380px}.how{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+</style></head><body>
+<nav><a class="logo" href="index.html">ORYZVÉ</a><a href="#services">Services</a><a href="#empty-legs">Empty Legs</a><a href="#morocco">Morocco</a><a class="asklink" href="https://wa.me/212633523734">WhatsApp</a></nav>
+<div class="wrap">
+<header class="hero">
+<div><p class="label">Private concierge — Morocco, then wherever</p>
+<h1>One message.<br>The rest is <em>arranged</em>.</h1>
+<p class="sub">A riad in Marrakech on Friday. A yacht off the Riviera on Saturday. A table that was fully booked yesterday. <b>ORYZVÉ coordinates it through independent operators</b> — you keep one contact, we make the calls you don't want to make.</p>
+<a class="ask" href="https://wa.me/212633523734?text=Hello%20ORYZV%C3%89%2C%20I%20have%20a%20request.">Start on WhatsApp</a>
+<div class="hero-meta"><span>Based in Morocco</span><span>Worldwide by request</span><span>Operators paid directly</span></div></div>
+<figure><img src="assets/hero-jet.jpg" alt="Private aircraft at dusk"><figcaption>Private aviation, coordinated</figcaption></figure>
+</header>
 
-<section><div class="wrap split"><div><p class="label">ORYZVÉ Concierge</p><h2>A more considered way to experience the <em>extraordinary</em>.</h2><p class="lead">ORYZVÉ is a private concierge service dedicated to arranging exceptional travel and lifestyle experiences. Through a network of professional service providers, we coordinate tailored solutions with attention to detail, discretion and individual preferences.</p>
-<div class="principles"><div class="principle"><span>◇</span><h3>Personal coordination</h3><p class="muted">One point of contact, from first request to final detail.</p></div><div class="principle"><span>◇</span><h3>Curated arrangements</h3><p class="muted">Options selected around the occasion, not a catalogue.</p></div><div class="principle"><span>◇</span><h3>Discreet service</h3><p class="muted">Privacy and preferences respected throughout.</p></div></div></div>
-<img src="assets/jet-interior.webp" alt="Elegant private aircraft interior" loading="lazy"></div></section>
+<section id="services"><p class="label">What we arrange</p><h2>Five things, done <em>properly</em>.</h2>
+<div class="index">
+<a class="row rv" href="private-aviation.html"><span class="n">i.</span><h3>Private aviation</h3><p>Charter requests and empty legs, quoted by licensed operators. Casablanca–Paris, Marrakech–Nice, or the repositioning flight nobody advertised.</p><img src="assets/jet-flight.jpg" alt=""></a>
+<a class="row rv" href="yacht-charters.html"><span class="n">ii.</span><h3>Yachts</h3><p>A day boat out of Cannes, a week in the Balearics. Crew, route and lunch stop agreed before you step aboard.</p><img src="assets/yacht.jpg" alt=""></a>
+<a class="row rv" href="helicopter-transfers.html"><span class="n">iii.</span><h3>Helicopters</h3><p>Airport to hotel without the traffic, or Marrakech to the Agafay desert in time for sunset.</p><img src="assets/helicopter.jpg" alt=""></a>
+<a class="row rv" href="ground-transportation.html"><span class="n">iv.</span><h3>Chauffeurs</h3><p>A driver who knows which door, which terminal, and when to be early. By the hour or by the week.</p><img src="assets/chauffeur.webp" alt=""></a>
+<a class="row rv" href="bespoke-experiences.html"><span class="n">v.</span><h3>Everything else</h3><p>Hotels, restaurants, nightclubs, spas, ski resorts. If it needs a booking, it goes through us — that's the point.</p><img src="assets/nightlife.png" alt=""></a>
+</div></section>
 
-<section id="services" style="padding-top:20px"><div class="wrap"><p class="label">Our Services</p><h2>Exceptional services.<br><em>One point of contact.</em></h2><div class="services"><article class="card"><img src="assets/jet-flight.jpg" alt="Private Aviation arranged through ORYZVÉ" loading="lazy"><div><span class="label">01</span><h3>Private Aviation</h3><p>Private aircraft charter arrangements, tailored flight requests and personalized aviation coordination.</p><a href="private-aviation.html">Explore Aviation →</a></div></article><article class="card"><img src="assets/yacht.jpg" alt="Yacht Charters arranged through ORYZVÉ" loading="lazy"><div><span class="label">02</span><h3>Yacht Charters</h3><p>Private yacht arrangements, tailored sailing experiences and charter coordination.</p><a href="yacht-charters.html">Explore Yacht Charters →</a></div></article><article class="card"><img src="assets/helicopter.jpg" alt="Helicopter Transfers arranged through ORYZVÉ" loading="lazy"><div><span class="label">03</span><h3>Helicopter Transfers</h3><p>Private helicopter transfer requests and coordination through professional providers.</p><a href="helicopter-transfers.html">Explore Transfers →</a></div></article><article class="card"><img src="assets/chauffeur.webp" alt="Ground Transportation arranged through ORYZVÉ" loading="lazy"><div><span class="label">04</span><h3>Ground Transportation</h3><p>Chauffeur services, luxury vehicles, airport transfers and tailored ground arrangements.</p><a href="ground-transportation.html">Explore Transportation →</a></div></article><article class="card"><img src="assets/spa.png" alt="Bespoke Experiences arranged through ORYZVÉ" loading="lazy"><div><span class="label">05</span><h3>Bespoke Experiences</h3><p>Personalized lifestyle requests, VIP access, exclusive experiences and tailored arrangements.</p><a href="bespoke-experiences.html">Discover Experiences →</a></div></article></div></div></section>
+<section id="morocco"><p class="label">Home ground</p><h2>Morocco first. <em>Then the map opens.</em></h2>
+<p class="lead">We start where we know the ground — Marrakech, Casablanca, the Atlas, the desert at Merzouga — and arrange the same standard abroad, through partners we have terms with in writing.</p>
+<div class="morocco">
+<div class="a rv"><img src="assets/spa.png" alt="Spa in Morocco"></div>
+<div class="b rv"><img src="assets/ski.png" alt="Ski resort"><small>Winter, arranged — ski stays by request</small></div>
+<div class="note rv"><p>“Consider it handled” is not a slogan. It is the whole service: you ask once, in writing, and hear back with options and a price.</p></div>
+</div></section>
 
-<section class="offers" id="empty-legs"><div class="wrap"><p class="label">Private Aviation · Empty Legs</p><h2>Empty legs, <em>quietly available</em>.</h2><p class="lead">Aircraft repositioning flights, offered at a fraction of a full charter. Each is subject to availability and confirmed on request.</p><div class="offer-grid"><article class="offer-card"><span class="label">Empty Leg</span><div class="route">Milan <em>→</em> Grenoble</div><div class="meta">Sunday 3 January 2027<br>12:10 – 13:00 · Challenger 3500</div><div class="price">£5,775 <small>taxes &amp; fees excluded</small></div><a class="btn champagne" href="https://wa.me/212633523734?text=Hello%20ORYZV%C3%89%2C%20I%20am%20interested%20in%20the%20empty%20leg%20Milan%20to%20Grenoble%20on%20Sunday%203%20January%202027%2C%2012%3A10%20%E2%80%93%2013%3A00%2C%20Challenger%203500%2C%20%C2%A35%2C775.%20Is%20it%20still%20available%3F" target="_blank" rel="noopener">Enquire on WhatsApp</a></article><article class="offer-card"><span class="label">Empty Leg</span><div class="route">Florence <em>→</em> Milan</div><div class="meta">Sunday 3 January 2027<br>16:00 – 16:45 · Challenger 3500</div><div class="price">£5,250 <small>taxes &amp; fees excluded</small></div><a class="btn champagne" href="https://wa.me/212633523734?text=Hello%20ORYZV%C3%89%2C%20I%20am%20interested%20in%20the%20empty%20leg%20Florence%20to%20Milan%20on%20Sunday%203%20January%202027%2C%2016%3A00%20%E2%80%93%2016%3A45%2C%20Challenger%203500%2C%20%C2%A35%2C250.%20Is%20it%20still%20available%3F" target="_blank" rel="noopener">Enquire on WhatsApp</a></article><article class="offer-card"><span class="label">Empty Leg</span><div class="route">Milan <em>→</em> Nice</div><div class="meta">Tuesday 12 January 2027<br>08:15 – 09:00 · Challenger 3500</div><div class="price">£5,250 <small>taxes &amp; fees excluded</small></div><a class="btn champagne" href="https://wa.me/212633523734?text=Hello%20ORYZV%C3%89%2C%20I%20am%20interested%20in%20the%20empty%20leg%20Milan%20to%20Nice%20on%20Tuesday%2012%20January%202027%2C%2008%3A15%20%E2%80%93%2009%3A00%2C%20Challenger%203500%2C%20%C2%A35%2C250.%20Is%20it%20still%20available%3F" target="_blank" rel="noopener">Enquire on WhatsApp</a></article><article class="offer-card"><span class="label">Empty Leg</span><div class="route">Nice <em>→</em> Milan</div><div class="meta">Thursday 14 January 2027<br>11:45 – 12:30 · Challenger 3500</div><div class="price">£5,250 <small>taxes &amp; fees excluded</small></div><a class="btn champagne" href="https://wa.me/212633523734?text=Hello%20ORYZV%C3%89%2C%20I%20am%20interested%20in%20the%20empty%20leg%20Nice%20to%20Milan%20on%20Thursday%2014%20January%202027%2C%2011%3A45%20%E2%80%93%2012%3A30%2C%20Challenger%203500%2C%20%C2%A35%2C250.%20Is%20it%20still%20available%3F" target="_blank" rel="noopener">Enquire on WhatsApp</a></article></div><p class="disclaimer">Prices exclude taxes and fees and are subject to availability, operator confirmation and change without notice. ORYZVÉ is a concierge and intermediary: we coordinate arrangements through independent licensed operators and do not own or operate aircraft.</p></div></section>
-<section class="interlude" style="background-image:url('assets/yacht.jpg')"><div class="wrap"><p class="label">The Experience</p><h2>Arrive. <em>We have thought of the rest.</em></h2></div></section>
-<section class="dark"><div class="wrap"><p class="label">Why ORYZVÉ</p><h2>Beyond the arrangement, it’s the attention to <em>detail</em>.</h2><div class="grid4">
-<div class="feature"><h3>Personalized</h3><p class="muted">Every request is approached individually.</p></div>
-<div class="feature"><h3>Connected</h3><p class="muted">Access to a network of independent service providers.</p></div>
-<div class="feature"><h3>Discreet</h3><p class="muted">Respect for client privacy and preferences.</p></div>
-<div class="feature"><h3>Coordinated</h3><p class="muted">One point of contact throughout the arrangement.</p></div></div></div></section>
+<section id="empty-legs"><p class="label">Empty legs — January</p><h2>Flights already going <em>your way</em>.</h2>
+<p class="lead">An empty leg is a repositioning flight sold below charter price. Fixed route, fixed hour — if it fits your plans, it is the cheapest seat in private aviation.</p>
+<div class="legs">
+<article class="leg rv"><span class="label">Sun 3 Jan 2027</span><div class="route">Milan <em>→</em> Grenoble</div><div class="meta">12:10 – 13:00<br>Challenger 3500</div><div class="price">£5,775 <small>taxes &amp; fees excluded</small></div><a href="https://wa.me/212633523734?text=Hello%20ORYZV%C3%89%2C%20empty%20leg%20Milan%20to%20Grenoble%2C%203%20Jan%202027%2C%20%C2%A35%2C775%20%E2%80%94%20still%20available%3F">Ask on WhatsApp</a></article>
+<article class="leg rv"><span class="label">Sun 3 Jan 2027</span><div class="route">Florence <em>→</em> Milan</div><div class="meta">16:00 – 16:45<br>Challenger 3500</div><div class="price">£5,250 <small>taxes &amp; fees excluded</small></div><a href="https://wa.me/212633523734?text=Hello%20ORYZV%C3%89%2C%20empty%20leg%20Florence%20to%20Milan%2C%203%20Jan%202027%2C%20%C2%A35%2C250%20%E2%80%94%20still%20available%3F">Ask on WhatsApp</a></article>
+<article class="leg rv"><span class="label">Tue 12 Jan 2027</span><div class="route">Milan <em>→</em> Nice</div><div class="meta">08:15 – 09:00<br>Challenger 3500</div><div class="price">£5,250 <small>taxes &amp; fees excluded</small></div><a href="https://wa.me/212633523734?text=Hello%20ORYZV%C3%89%2C%20empty%20leg%20Milan%20to%20Nice%2C%2012%20Jan%202027%2C%20%C2%A35%2C250%20%E2%80%94%20still%20available%3F">Ask on WhatsApp</a></article>
+<article class="leg rv"><span class="label">Thu 14 Jan 2027</span><div class="route">Nice <em>→</em> Milan</div><div class="meta">11:45 – 12:30<br>Challenger 3500</div><div class="price">£5,250 <small>taxes &amp; fees excluded</small></div><a href="https://wa.me/212633523734?text=Hello%20ORYZV%C3%89%2C%20empty%20leg%20Nice%20to%20Milan%2C%2014%20Jan%202027%2C%20%C2%A35%2C250%20%E2%80%94%20still%20available%3F">Ask on WhatsApp</a></article>
+</div>
+<p class="disclaimer">Subject to availability and operator confirmation. ORYZVÉ is a concierge and intermediary — we coordinate through independent licensed operators and do not own or operate aircraft. You pay the operator directly.</p>
+</section></div>
 
-<section><div class="wrap"><p class="label">How It Works</p><h2>From your request to the final <em>detail</em>.</h2><div class="steps">
-<div class="step"><b>01</b><h3>Share your request</h3><p class="muted">Tell us what you need, where you want to go and your preferences.</p></div>
-<div class="step"><b>02</b><h3>We source the possibilities</h3><p class="muted">We identify suitable arrangements through relevant independent providers.</p></div>
-<div class="step"><b>03</b><h3>Review your proposal</h3><p class="muted">You receive the available options, relevant details and quotation.</p></div>
-<div class="step"><b>04</b><h3>We coordinate the arrangement</h3><p class="muted">Once approved and confirmed, we coordinate the agreed arrangements with the providers.</p></div>
-</div></div></section>
+<div class="interlude"><img id="px" src="assets/yacht.jpg" alt="Yacht at sea"><div class="over"><div class="wrap"><p class="label" style="color:#D8C5A3">The idea</p><h2>Arrive. <em>We thought of the rest.</em></h2></div></div></div>
 
-<section style="padding-top:20px"><div class="wrap"><p class="label">Destinations</p><h2>Wherever the occasion <em>takes you</em>.</h2><p class="lead">A curated selection of destinations where ORYZVÉ can help arrange services, subject to availability. ORYZVÉ does not claim operational offices in these locations.</p><div class="destinations"><div class="destination"><img src="assets/spa.png" alt="Morocco" loading="lazy"><span><small>Foundation</small>Morocco</span></div><div class="destination"><img src="assets/yacht.jpg" alt="Monaco" loading="lazy"><span><small>By request</small>Monaco</span></div><div class="destination"><img src="assets/nightlife.png" alt="French Riviera" loading="lazy"><span><small>By request</small>French Riviera</span></div><div class="destination"><img src="assets/business.jpg" alt="Dubai" loading="lazy"><span><small>By request</small>Dubai</span></div><div class="destination"><img src="assets/nightlife.png" alt="Ibiza" loading="lazy"><span><small>By request</small>Ibiza</span></div><div class="destination"><img src="assets/yacht.jpg" alt="Mediterranean" loading="lazy"><span><small>By request</small>Mediterranean</span></div></div></div></section>
+<div class="wrap"><section><p class="label">How it works</p><h2>No forms. <em>A conversation.</em></h2>
+<div class="how"><div class="prose rv">
+<p>You write what you need — dates, places, who is coming. We come back with <em>real options and a price</em>, not a brochure.</p>
+<p>You approve, you pay the operator directly, and we stay on the thread until the car, the boat or the table is <em>exactly where it should be</em>.</p></div>
+<aside><b>Written, always</b>Everything on WhatsApp or email. No phone tag, no surprises.
+<b>One contact</b>You never chase five providers. We do.
+<b>Honest limits</b>If we cannot arrange it well, we say so before you pay anyone.</aside></div></section>
 
-<section class="statement" style="background-image:url('assets/jet-interior.webp')"><div class="wrap"><p class="label" style="color:#d8c5a3">The ORYZVÉ Philosophy</p><h2>Luxury is not simply where you go. <em>It’s how effortlessly everything comes together.</em></h2><p class="lead" style="color:#eee8dc">Exceptional arrangements involve many moving parts. Our role is to coordinate them quietly, so the experience feels simple from the moment you ask.</p></div></section>
+<section class="close"><p class="label">Begin</p><h2>Tell us the plan.<br><em>We will take it from there.</em></h2>
+<a class="ask" href="https://wa.me/212633523734?text=Hello%20ORYZV%C3%89%2C%20I%20have%20a%20request.">WhatsApp +212 633 523 734</a></section></div>
 
-<section class="cta"><div class="wrap"><p class="label">Begin</p><h2>Your next arrangement begins with a <em>conversation</em>.</h2><p class="lead">Tell us what you have in mind. Our team will be pleased to explore the possibilities.</p><div class="actions" style="justify-content:center"><a class="btn champagne" href="request.html">Submit a Private Request</a><a class="btn" href="contact.html">Contact ORYZVÉ</a></div></div></section>
-</main><footer><div class="wrap"><div class="footer-grid">
-<div><div class="logo">ORYZVÉ</div><p class="muted">Private concierge, personally coordinated.<br>Morocco &amp; worldwide, subject to availability.</p></div>
-<div><h3>Services</h3><a href="private-aviation.html">Private Aviation</a><a href="yacht-charters.html">Yacht Charters</a><a href="helicopter-transfers.html">Helicopter Transfers</a><a href="ground-transportation.html">Ground Transportation</a><a href="bespoke-experiences.html">Bespoke Experiences</a></div>
-<div><h3>Company</h3><a href="about.html">About ORYZVÉ</a><a href="request.html">Request an Arrangement</a><a href="contact.html">Contact</a><a href="https://www.instagram.com/oryzve.concierge/" target="_blank" rel="noopener">Instagram</a></div>
-<div><h3>Contact</h3><a href="mailto:concierge@oryzve.company">concierge@oryzve.company</a><a href="https://wa.me/212633523734" target="_blank" rel="noopener">WhatsApp +212 633 523 734</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></div>
-</div><div class="copy"><span>© 2026 ORYZVÉ Concierge. All rights reserved.</span><span>The world, arranged around you.</span></div></div><div class="footer-wordmark" aria-hidden="true">ORYZVÉ</div></footer><a class="sticky-enquiry" href="request.html">Make an Enquiry</a></body></html>
+<footer><div class="wrap"><span class="logo">ORYZVÉ</span>
+<a href="mailto:concierge@oryzve.company">concierge@oryzve.company</a>
+<a href="https://wa.me/212633523734">WhatsApp</a>
+<a href="https://www.instagram.com/oryzve.concierge/">Instagram</a>
+<a href="about.html">About</a><a href="contact.html">Contact</a><a href="request.html">Make an Enquiry</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
+<div class="copy"><span>© 2026 ORYZVÉ Concierge</span><span>Consider it handled.</span></div></div></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const px=document.getElementById('px');let tick=false;
+addEventListener('scroll',()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{const r=px.parentElement.getBoundingClientRect();px.style.transform='scale(1.08) translateY('+((r.top+r.height/2-innerHeight/2)*-.05)+'px)';tick=false})},{passive:true});
+</script></body></html>
