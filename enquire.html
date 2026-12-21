@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enquire | ORYZVÉ</title><meta name="description" content="Enquire with ORYZVÉ — replies in writing.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="club.css"></head><body>
+<nav><a class="logo" href="index.html">ORYZVÉ</a><div class="links"><a href="experience.html">THE EXPERIENCE</a><a href="services.html">SERVICES</a><a href="destinations.html">DESTINATIONS</a><a href="journal.html">JOURNAL</a><a href="experience.html#about">ABOUT</a></div><a class="enquire" href="enquire.html">ENQUIRE →</a></nav>
+<header class="hero" style="background-image:url(assets/car-club-v3.jpg)"><div class="hero-copy"><p class="eyebrow">ENQUIRE</p><div class="rule"></div><h1>Tell us the<br><em>occasion.</em></h1><p class="lede">A few lines are enough. We reply in writing with options, total prices and terms.</p><div class="glass"><a href="experience.html">THE EXPERIENCE</a><a class="ghost" href="services.html">SERVICES</a></div></div></header>
+<section><p class="eyebrow" style="color:#6B5B4B">ENQUIRY</p><h2>Begin here.</h2>
+<form id="enquiry">
+<label>YOUR NAME<input name="name" required autocomplete="name"></label>
+<label>EMAIL OR WHATSAPP<input name="contact" required></label>
+<label>SERVICE<select name="service" id="service"><option>Private aviation</option><option>Yachts</option><option>Helicopters</option><option>Chauffeurs</option><option>Bespoke experiences</option><option>Empty leg</option><option>Something else</option></select></label>
+<label>DATES<input name="dates" placeholder="e.g. 12–15 January"></label>
+<label>GUESTS<input name="guests" placeholder="e.g. 4"></label>
+<label>DESTINATION<input name="destination" id="destination" placeholder="e.g. Gstaad, Marrakech, Monaco"></label>
+<label class="full">THE OCCASION<textarea name="message" rows="5" placeholder="What are we arranging for you?"></textarea></label>
+<div class="full"><button type="submit">SEND ENQUIRY VIA WHATSAPP →</button>
+<p style="margin-top:18px;color:#453B33">Prefer email? <a href="mailto:concierge@oryzve.company" style="text-decoration:underline">concierge@oryzve.company</a></p></div></form>
+<p class="disclaimer">ORYZVÉ is a concierge and intermediary. Services are operated by independent licensed operators; you pay the operator directly. Nothing is confirmed until you receive it in writing.</p></section>
+<script>
+const q=new URLSearchParams(location.search);
+const map={aviation:'Private aviation',yachts:'Yachts',helicopters:'Helicopters',chauffeurs:'Chauffeurs',bespoke:'Bespoke experiences'};
+if(map[q.get('service')])document.getElementById('service').value=map[q.get('service')];
+if(q.get('destination'))document.getElementById('destination').value=q.get('destination');
+document.getElementById('enquiry').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);
+const lines=['Hello ORYZVÉ, I would like to enquire.','Name: '+f.get('name'),'Contact: '+f.get('contact'),'Service: '+f.get('service'),'Dates: '+f.get('dates'),'Guests: '+f.get('guests'),'Destination: '+f.get('destination'),'Occasion: '+f.get('message')];
+location.href='https://wa.me/212633523734?text='+encodeURIComponent(lines.join('\n'));});
+</script>
+<footer><span class="logo" style="font-size:22px">ORYZVÉ</span><div class="links"><a href="experience.html">THE EXPERIENCE</a><a href="services.html">SERVICES</a><a href="destinations.html">DESTINATIONS</a><a href="journal.html">JOURNAL</a><a href="enquire.html">ENQUIRE</a></div><span><a href="https://www.instagram.com/oryzve.concierge">IG</a>&nbsp;&nbsp;<a href="https://www.linkedin.com/company/oryzve-concierge">IN</a></span></footer>
+</body></html>
