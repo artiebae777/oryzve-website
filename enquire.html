@@ -16,27 +16,31 @@
 </nav>
 <p class="menu-foot">CONSIDER IT HANDLED.</p>
 </div></div>
-<header class="hero" style="background-image:url(assets/private-chauffeur-luxury-hotel-monaco-arrival.webp)"><div class="hero-copy"><p class="eyebrow">ENQUIRE</p><div class="rule"></div><h1>Tell us the<br><em>occasion.</em></h1><p class="lede">A few lines are enough. We reply in writing with options, total prices and terms.</p><div class="glass"><a href="experience.html">THE EXPERIENCE</a><a class="ghost" href="services.html">SERVICES</a></div></div></header>
+<header class="hero" style="background-image:url(assets/private-chauffeur-luxury-hotel-monaco-arrival.jpg)"><div class="hero-copy"><p class="eyebrow">ENQUIRE</p><div class="rule"></div><h1>Tell us the<br><em>occasion.</em></h1><p class="lede">A few lines are enough. We reply in writing with options, total prices and terms.</p><div class="glass"><a href="experience.html">THE EXPERIENCE</a><a class="ghost" href="services.html">SERVICES</a></div></div></header>
 <section><p class="eyebrow" style="color:#6B5B4B">ENQUIRY</p><h2>Begin here.</h2>
-<form id="enquiry">
+<form id="enquiry" action="https://formsubmit.co/concierge@oryzve.company" method="POST">
+<input type="hidden" name="_subject" value="New ORYZVÉ enquiry">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" value="https://oryzve.company/enquire.html?sent=1">
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
 <label>YOUR NAME<input name="name" required autocomplete="name"></label>
-<label>EMAIL OR WHATSAPP<input name="contact" required></label>
+<label>EMAIL<input type="email" name="email" required autocomplete="email"></label>
+<label>WHATSAPP (OPTIONAL)<input type="tel" name="whatsapp" autocomplete="tel"></label>
 <label>SERVICE<select name="service" id="service"><option>Private aviation</option><option>Yachts</option><option>Helicopters</option><option>Chauffeurs</option><option>Bespoke experiences</option><option>Empty leg</option><option>Something else</option></select></label>
 <label>DATES<input name="dates" placeholder="e.g. 12–15 January"></label>
 <label>GUESTS<input name="guests" placeholder="e.g. 4"></label>
 <label>DESTINATION<input name="destination" id="destination" placeholder="e.g. Gstaad, Marrakech, Monaco"></label>
 <label class="full">THE OCCASION<textarea name="message" rows="5" placeholder="What are we arranging for you?"></textarea></label>
-<div class="full"><button type="submit">SEND ENQUIRY VIA WHATSAPP →</button>
-<p style="margin-top:18px;color:#453B33">Prefer email? <a href="mailto:concierge@oryzve.company" style="text-decoration:underline">concierge@oryzve.company</a></p></div></form>
+<div class="full"><button type="submit">SEND ENQUIRY →</button>
+<p style="margin-top:18px;color:#453B33">Sent directly to <a href="mailto:concierge@oryzve.company" style="text-decoration:underline">concierge@oryzve.company</a>. Prefer WhatsApp? <a href="https://wa.me/212633523734" target="_blank" rel="noopener" style="text-decoration:underline">+212 633 523 734</a></p>
+<p id="sent" class="full" role="status" style="display:none;margin-top:18px;color:#453B33"><strong>Thank you. Your enquiry has been sent.</strong> We reply in writing.</p></div></form>
 <p class="disclaimer">ORYZVÉ is a concierge and intermediary. Services are operated by independent licensed operators; you pay the operator directly. Nothing is confirmed until you receive it in writing.</p></section>
 <script>
 const q=new URLSearchParams(location.search);
 const map={aviation:'Private aviation',yachts:'Yachts',helicopters:'Helicopters',chauffeurs:'Chauffeurs',bespoke:'Bespoke experiences'};
 if(map[q.get('service')])document.getElementById('service').value=map[q.get('service')];
 if(q.get('destination'))document.getElementById('destination').value=q.get('destination');
-document.getElementById('enquiry').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);
-const lines=['Hello ORYZVÉ, I would like to enquire.','Name: '+f.get('name'),'Contact: '+f.get('contact'),'Service: '+f.get('service'),'Dates: '+f.get('dates'),'Guests: '+f.get('guests'),'Destination: '+f.get('destination'),'Occasion: '+f.get('message')];
-location.href='https://wa.me/212633523734?text='+encodeURIComponent(lines.join('\n'));});
+if(q.get('sent')==='1')document.getElementById('sent').style.display='block';
 </script>
 <footer><span class="logo" style="font-size:22px">ORYZVÉ</span><div class="links"><a href="experience.html">THE EXPERIENCE</a><a href="services.html">SERVICES</a><a href="destinations.html">DESTINATIONS</a><a href="journal.html">JOURNAL</a><a href="enquire.html">ENQUIRE</a></div><span><a href="https://www.instagram.com/oryzve.concierge">IG</a>&nbsp;&nbsp;<a href="https://www.linkedin.com/company/oryzve-concierge">IN</a></span></footer>
 <script>

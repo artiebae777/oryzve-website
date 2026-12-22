@@ -7,9 +7,13 @@
 <a href="about.html">About</a><a href="contact.html">Contact</a><a class="enquiry" href="request.html">Make an Enquiry</a>
 <button class="burger" aria-label="Open menu">☰</button></nav></header>
 <div class="mobile-menu"><button class="close" aria-label="Close menu">×</button><a href="index.html">Home</a><a href="private-aviation.html">Private Aviation</a><a href="yacht-charters.html">Yacht Charters</a><a href="helicopter-transfers.html">Helicopter Transfers</a><a href="ground-transportation.html">Ground Transportation</a><a href="bespoke-experiences.html">Bespoke Experiences</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="request.html">Make an Enquiry</a></div><main>
-<section class="hero page-hero" style="background-image:url('assets/private-aviation-charter-aircraft.jpg')"><div class="wrap"><p class="label">Request a Private Arrangement</p><h1>Your <em>private request.</em></h1><p>Tell us what you have in mind. Your request opens in WhatsApp, ready to send to ORYZVÉ.</p></div></section>
+<section class="hero page-hero" style="background-image:url('assets/private-aviation-charter-aircraft.jpg')"><div class="wrap"><p class="label">Request a Private Arrangement</p><h1>Your <em>private request.</em></h1><p>Tell us what you have in mind. Your request is sent directly to ORYZVÉ by email.</p></div></section>
 <section><div class="wrap"><p class="label">Private Enquiry</p><h2>Begin with <em>the details.</em></h2><p class="lead">No payment details or identity documents are requested here. Availability and pricing are confirmed only after ORYZVÉ reviews your request with relevant providers.</p>
-<form id="enquiry-form" novalidate>
+<form id="enquiry-form" action="https://formsubmit.co/concierge@oryzve.company" method="POST" novalidate>
+<input type="hidden" name="_subject" value="New ORYZVÉ arrangement request">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" value="https://oryzve.company/request.html?sent=1">
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
 <div class="field full"><label for="service">01 · What are you looking for?</label><select id="service" name="Service" required>
 <option value="">Select a service</option><option>Private Aviation</option><option>Yacht Charter</option><option>Helicopter Transfer</option><option>Ground Transportation</option><option>Bespoke Experience</option></select></div>
 
@@ -26,14 +30,14 @@
 <div class="field"><label for="guests">Number of guests / passengers</label><input id="guests" name="Guests" type="number" min="1" value="2"></div>
 
 <div class="field"><label for="name">02 · Full name</label><input id="name" name="Full name" autocomplete="name" required></div>
-<div class="field"><label for="email">Email</label><input id="email" name="Email" type="email" autocomplete="email" required></div>
+<div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
 <div class="field"><label for="phone">Telephone / WhatsApp</label><input id="phone" name="Telephone or WhatsApp" type="tel" autocomplete="tel"></div>
 <div class="field full"><label for="details">Additional requirements</label><textarea id="details" name="Additional requirements" placeholder="Preferences, timing, occasion, or anything else ORYZVÉ should know."></textarea></div>
 <div class="field full"><label style="text-transform:none;letter-spacing:0;font-weight:500"><input type="checkbox" name="privacy" required style="width:auto"> I agree that ORYZVÉ may use these details to respond to my enquiry, in line with the <a href="privacy.html" style="text-decoration:underline">Privacy Policy</a>.</label></div>
 <p class="error field full" id="form-error" role="alert"></p>
-<div class="field full"><div class="actions" style="margin:0"><button class="btn champagne" type="submit">Send via WhatsApp</button><a class="btn" id="mailto-fallback" href="mailto:concierge@oryzve.company?subject=Private%20arrangement%20request%20—%20ORYZVÉ">Send by Email Instead</a></div></div>
+<div class="field full"><div class="actions" style="margin:0"><button class="btn champagne" type="submit">Send Enquiry</button><a class="btn" id="mailto-fallback" href="mailto:concierge@oryzve.company?subject=Private%20arrangement%20request%20—%20ORYZVÉ">Send by Email Instead</a></div></div>
 </form>
-<div class="success" id="success"><h3 style="font-size:2.2rem">Your request is ready.</h3><p>WhatsApp should have opened with your message prepared. Press send there to deliver it to ORYZVÉ. If it did not open, use “Send by Email Instead” above.</p></div>
+<div class="success" id="success"><h3 style="font-size:2.2rem">Thank you.</h3><p>Your enquiry has been sent to concierge@oryzve.company. We reply in writing.</p></div>
 </div></section></main><footer><div class="wrap"><div class="footer-grid">
 <div><div class="logo">ORYZVÉ</div><p class="muted">Private concierge, personally coordinated.<br>Morocco &amp; worldwide, subject to availability.</p></div>
 <div><h3>Services</h3><a href="private-aviation.html">Private Aviation</a><a href="yacht-charters.html">Yacht Charters</a><a href="helicopter-transfers.html">Helicopter Transfers</a><a href="ground-transportation.html">Ground Transportation</a><a href="bespoke-experiences.html">Bespoke Experiences</a></div>
