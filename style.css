@@ -353,3 +353,27 @@ footer{overflow:hidden}
 .offer-card .price small{font-size:13px;color:#77736d;font-family:Manrope,sans-serif}
 .offer-card .btn{align-self:flex-start;margin-top:10px}
 .offers .disclaimer{color:#77736d;font-size:13px;line-height:1.7;margin-top:26px;max-width:760px}
+/* Mobile sticky CTA — glass pill, current vibe */
+.mobile-cta{display:none}
+@media(max-width:850px){.mobile-cta{position:fixed;z-index:40;left:16px;right:16px;bottom:16px;display:flex;gap:10px;padding:10px;border-radius:999px;background:rgba(28,23,19,.55);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.30);box-shadow:0 18px 50px rgba(20,16,13,.35)}
+.mobile-cta a{flex:1;text-align:center;padding:14px 10px;border-radius:999px;font-size:11px;letter-spacing:.24em;font-weight:700;background:rgba(255,255,255,.94);color:#211D1A}
+.mobile-cta a.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.7)}
+body{padding-bottom:92px}}
+
+/* Accessibility: visible focus everywhere */
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid #8A7A68;outline-offset:3px}
+
+/* Full-frame pictures — edge to edge, phone + laptop (1 Jan 2027) */
+html,body{width:100%;overflow-x:clip}
+img{max-width:100%}
+.hero,.page-hero,.statement,.interlude{width:100%;min-height:100vh;min-height:100svh;min-height:100dvh;background-size:cover;background-position:center center;background-repeat:no-repeat}
+.hero::before,.statement::before,.interlude::before{background-size:cover;background-position:center center;background-repeat:no-repeat}
+.split>img{width:100%;height:min(760px,92svh);object-fit:cover;object-position:center center;display:block}
+.card img,.destination img{width:100%;object-fit:cover;object-position:center center;display:block}
+.destination img{height:100%}
+@media(max-width:850px){
+  .hero,.page-hero,.statement,.interlude{min-height:100vh;min-height:100svh;min-height:100dvh}
+  .split>img{height:72svh;min-height:520px}
+  .card img,.card:nth-child(-n+2) img{height:auto;aspect-ratio:1/1}
+  .destination,.destination:nth-child(n){height:68svh;min-height:480px}
+}

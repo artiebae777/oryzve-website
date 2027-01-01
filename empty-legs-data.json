@@ -1,0 +1,123 @@
+{
+  "checked": "2027-01-01",
+  "note": "Single source for empty-leg listings. Total confirmed in writing before commitment; subject to availability and operator confirmation. Departed legs expire on-page via data-expires.",
+  "legs": [
+    {
+      "from": "Wevelgem",
+      "to": "Sion",
+      "date": "2027-01-03",
+      "aircraft": "Citation CJ4 Gen 2",
+      "seats": 9,
+      "price": "€3,900",
+      "price_basis": "price as listed"
+    },
+    {
+      "from": "Salzburg",
+      "to": "Paris",
+      "date": "2027-01-05",
+      "aircraft": "Bombardier Global 6000",
+      "seats": 12,
+      "price": "€17,300",
+      "price_basis": "price as listed"
+    },
+    {
+      "from": "Vienna",
+      "to": "London",
+      "date": "2027-01-16",
+      "aircraft": "Embraer Praetor 600",
+      "seats": 9,
+      "price": "£13,000",
+      "price_basis": "price as listed"
+    },
+    {
+      "from": "Samedan",
+      "to": "Brussels",
+      "date": "2027-01-17",
+      "aircraft": "Falcon 7X",
+      "seats": 14,
+      "price": "€17,300",
+      "price_basis": "price as listed"
+    },
+    {
+      "from": "Cannes",
+      "to": "Wevelgem",
+      "date": "2027-01-22",
+      "aircraft": "Citation CJ4 Gen 2",
+      "seats": 9,
+      "price": "€5,000",
+      "price_basis": "price as listed"
+    },
+    {
+      "from": "London",
+      "to": "Grenoble",
+      "date": "2027-01-02",
+      "aircraft": null,
+      "seats": null,
+      "price": "£8,200",
+      "price_basis": "price as listed, updated"
+    },
+    {
+      "from": "London",
+      "to": "Innsbruck",
+      "date": "2027-01-03",
+      "aircraft": "Embraer Legacy 600",
+      "seats": 13,
+      "price": "£10,700",
+      "price_basis": "price as listed"
+    },
+    {
+      "from": "Dublin",
+      "to": "London",
+      "date": "2027-01-05",
+      "aircraft": "Embraer Praetor 600",
+      "seats": 9,
+      "price": "£6,700",
+      "price_basis": "price as listed"
+    },
+    {
+      "from": "Marrakech",
+      "to": "Wevelgem",
+      "date": "2027-01-09",
+      "aircraft": "Citation CJ4 Gen 2",
+      "seats": 9,
+      "price": "€11,000",
+      "price_basis": "price as listed"
+    },
+    {
+      "from": "Milan",
+      "to": "Grenoble",
+      "date": "2027-01-03",
+      "aircraft": "Challenger 3500",
+      "seats": null,
+      "price": "£5,775",
+      "price_basis": "base, taxes & fees excluded"
+    },
+    {
+      "from": "Florence",
+      "to": "Milan",
+      "date": "2027-01-03",
+      "aircraft": "Challenger 3500",
+      "seats": null,
+      "price": "£5,250",
+      "price_basis": "base, taxes & fees excluded"
+    },
+    {
+      "from": "Milan",
+      "to": "Nice",
+      "date": "2027-01-12",
+      "aircraft": "Challenger 3500",
+      "seats": null,
+      "price": "£5,250",
+      "price_basis": "base, taxes & fees excluded"
+    },
+    {
+      "from": "Nice",
+      "to": "Milan",
+      "date": "2027-01-14",
+      "aircraft": "Challenger 3500",
+      "seats": null,
+      "price": "£5,250",
+      "price_basis": "base, taxes & fees excluded"
+    }
+  ]
+}

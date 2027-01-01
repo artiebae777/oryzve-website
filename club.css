@@ -70,3 +70,52 @@ body.menu-open .menu-overlay{opacity:1;visibility:visible;transform:none}
 @media(prefers-reduced-motion:reduce){.menu-overlay,.menu-links a,.menu-button,.menu-close{transition:none}}
 
 .faq{max-width:900px;margin:0 auto;padding:80px 24px}.faq details{border-top:1px solid rgba(0,0,0,.18);padding:20px 0}.faq summary{cursor:pointer;font-size:20px}.faq p{line-height:1.7}
+/* Mobile sticky CTA — glass pill, current vibe */
+.mobile-cta{display:none}
+@media(max-width:850px){.mobile-cta{position:fixed;z-index:40;left:16px;right:16px;bottom:16px;display:flex;gap:10px;padding:10px;border-radius:999px;background:rgba(28,23,19,.55);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.30);box-shadow:0 18px 50px rgba(20,16,13,.35)}
+.mobile-cta a{flex:1;text-align:center;padding:14px 10px;border-radius:999px;font-size:11px;letter-spacing:.24em;font-weight:700;background:rgba(255,255,255,.94);color:#211D1A}
+.mobile-cta a.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.7)}
+body{padding-bottom:92px}}
+
+/* Accessibility: visible focus everywhere */
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid #8A7A68;outline-offset:3px}
+body>nav .links a,body>nav .logo,body>nav .enquire{white-space:nowrap}
+
+/* Full-frame pictures — edge to edge, phone + laptop (1 Jan 2027) */
+html,body{width:100%;overflow-x:clip}
+img{max-width:100%}
+.hero{width:100%;min-height:100vh;min-height:100svh;min-height:100dvh;background-size:cover;background-position:center center;background-repeat:no-repeat}
+.hero-copy{width:100%}
+.strips{width:100%}
+.strip{min-height:clamp(520px,74svh,780px);background-size:cover;background-position:center center;background-repeat:no-repeat}
+section.split:has(>img){padding:0;gap:0;align-items:stretch}
+section.split:has(>img)>div{display:flex;flex-direction:column;justify-content:center;padding:96px 6vw}
+section.split:has(>img)>img{width:100%;height:100%;min-height:min(760px,92svh);object-fit:cover;object-position:center center;display:block}
+.card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center center;display:block}
+@media(max-width:850px){
+  .hero{min-height:100vh;min-height:100svh;min-height:100dvh}
+  .hero-copy{padding:18vh 6vw 132px}
+  .strips{grid-template-columns:1fr 1fr}
+  .strip{min-height:62svh}
+  section.split:has(>img)>div{padding:72px 6vw}
+  section.split:has(>img)>img{height:72svh;min-height:520px}
+  .card img{aspect-ratio:1/1}
+}
+@media(max-width:560px){
+  .hero-copy{padding-left:20px;padding-right:20px}
+  .strip{min-height:58svh}
+  section.split:has(>img)>img{height:68svh;min-height:480px}
+}
+section.split:has(>img)>div .btn{align-self:flex-start}
+@media(max-width:850px){
+  .hero-copy{padding-top:15svh}
+  .hero-copy h1{font-size:clamp(46px,13vw,60px)}
+  .hero-copy .lede{margin-top:16px}
+  .hero-copy .glass{margin-top:22px;flex-wrap:wrap}
+}
+@media(max-width:560px){
+  .hero-copy .eyebrow{font-size:10px;letter-spacing:.24em;line-height:1.7}
+  .hero-copy .glass{display:flex;width:100%;flex-wrap:nowrap;gap:8px;padding:8px}
+  .hero-copy .glass a{flex:1 1 auto;text-align:center;padding:12px 8px;font-size:10px;letter-spacing:.16em;white-space:nowrap}
+  .hero-copy .glass a.ghost{flex:0 0 auto}
+}
