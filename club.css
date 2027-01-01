@@ -134,3 +134,39 @@ body>nav,.glass,.strip span,.mobile-cta{box-shadow:0 18px 50px rgba(20,16,13,.28
 .glass a.ghost,.mobile-cta a.ghost{background:rgba(255,255,255,.14);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
 .btn{background:linear-gradient(135deg,rgba(255,255,255,.28),rgba(255,255,255,.10));backdrop-filter:blur(14px) saturate(150%);-webkit-backdrop-filter:blur(14px);box-shadow:inset 0 1px 0 rgba(255,255,255,.5)}
 .card{background:linear-gradient(135deg,rgba(255,255,255,.55),rgba(255,255,255,.28));box-shadow:0 18px 50px rgba(20,16,13,.12),inset 0 1px 0 rgba(255,255,255,.65)}
+
+/* Smaller classy mobile chrome — approval model 1 Jan */
+@media(max-width:850px){
+ body>nav{top:12px;left:16px;right:16px;padding:8px 12px 8px 16px}
+ body>nav .logo{font-size:17px;letter-spacing:.34em}
+ body>nav .logo img{width:24px!important;height:24px!important;vertical-align:-6px!important;margin-right:8px!important}
+ .menu-button{width:36px;height:36px;flex-basis:36px}
+ .menu-button span{width:15px}
+ .hero-copy{padding:14svh 20px 84px}
+ .hero-copy h1{font-size:clamp(40px,11.5vw,50px);line-height:1.04}
+ .hero-copy .eyebrow{font-size:9px;letter-spacing:.28em}
+ .hero-copy .rule{margin:16px 0}
+ .hero-copy .lede{font-size:15px;line-height:1.65;margin-top:14px}
+ .hero-copy .glass{margin-top:18px;padding:6px;gap:6px}
+ .hero-copy .glass a{padding:10px 14px;font-size:10px;letter-spacing:.2em}
+ .mobile-cta{left:20px;right:20px;bottom:14px;padding:6px;gap:6px}
+ .mobile-cta a{padding:10px 8px;font-size:10px;letter-spacing:.2em}
+ body{padding-bottom:72px}
+}
+@media(max-width:850px){
+ .hero-copy .glass a[href^="enquire"]{display:none}
+ .hero-copy h1{font-size:clamp(36px,10vw,44px)}
+ .hero-copy .lede{font-size:14px}
+}
+@media(max-width:850px){.hero-copy .glass{display:inline-flex;width:auto}.hero-copy .glass a{flex:0 0 auto;padding:9px 16px}}
+
+/* Hero text only — no box (Artemis, 1 Jan) */
+.hero-copy,.el-hero-copy{background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;text-shadow:0 2px 18px rgba(0,0,0,.65),0 1px 3px rgba(0,0,0,.8)}
+.hero-copy h1,.el-hero-copy h1{font-size:clamp(44px,5.4vw,76px)}
+@media(max-width:850px){
+ .hero-copy,.el-hero-copy{margin:0!important;padding:14svh 24px 92px!important}
+ .hero-copy h1,.el-hero-copy h1{font-size:clamp(34px,9.5vw,42px)!important;line-height:1.06}
+ .hero-copy .eyebrow,.el-hero-copy .eyebrow{font-size:9px;letter-spacing:.26em}
+ .hero-copy .rule,.el-hero-copy .rule{margin:14px 0}
+ .hero-copy .lede{font-size:14px;max-width:320px}
+}
